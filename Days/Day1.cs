@@ -20,7 +20,7 @@ public static class Day1
         Console.WriteLine($"PartOne: {total}");
     }
 
-        private static async Task PartTwo(long[] input)
+    private static async Task PartTwo(long[] input)
     {
         var groups = input.GroupBy(i => i)
             .OrderBy(o => o.Count())
